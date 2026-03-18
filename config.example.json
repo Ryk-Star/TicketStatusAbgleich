@@ -1,0 +1,17 @@
+{
+  "download_dir": "C:\\Users\\%USERNAME%\\Downloads",
+  "sx_export_filename": "ExportedData.xlsx",
+  "ca_export_filename": "export.xlsx",
+  "interval_minutes": { "sync_and_render": 3 },
+  "sql": {
+    "server": "s20024-msql-014.pagintra.ch",
+    "instance": "PAGDIV",
+    "database": "ServalX_Prod",
+    "username": "username***",
+    "password": "passwort***",
+    "driver": "ODBC Driver 18 for SQL Server",
+    "encrypt": true,
+    "trust_server_certificate": true,
+    "timeout_sec": 30
+  }
+}

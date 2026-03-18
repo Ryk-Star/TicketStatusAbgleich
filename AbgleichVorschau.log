@@ -1,0 +1,1738 @@
+2025-09-05 10:27:41,662 INFO Ticket-Abgleich startet�
+2025-09-05 10:56:10,143 INFO Ticket-Abgleich startet �
+2025-09-05 10:56:10,143 INFO Ticket-Abgleich startet�
+2025-09-05 10:56:10,144 DEBUG Template: C:\Projekte\TicketStatusAbgleich\templates\abgleich_template.html exists=True
+2025-09-05 10:56:15,148 ERROR GUI startete nicht innerhalb 5s � vermutlich fehlende Datei/Import
+2025-09-05 10:57:14,078 INFO Ticket-Abgleich startet �
+2025-09-05 10:57:14,080 INFO Ticket-Abgleich startet�
+2025-09-05 10:57:14,080 DEBUG Template: C:\Projekte\TicketStatusAbgleich\templates\abgleich_template.html exists=True
+2025-09-05 10:57:19,094 ERROR GUI startete nicht innerhalb 5s � vermutlich fehlende Datei/Import
+2025-09-05 11:01:19,454 ERROR Unbehandelter Fehler
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1043, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 994, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 60, in _watchdog
+    show_fatal(f"Startproblem. Siehe Log:\n{LOGFILE}")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 37, in show_fatal
+    raise SystemExit(1)
+SystemExit: 1
+2025-09-05 11:28:48,687 INFO Ticket-Abgleich startet �
+2025-09-05 11:28:48,688 INFO Startroutine beginnt �
+2025-09-05 11:28:48,688 DEBUG Template: C:\Projekte\TicketStatusAbgleich\templates\abgleich_template.html exists=True
+2025-09-05 11:28:49,978 ERROR Fehler beim Erzeugen des HTML
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 122, in main
+    result = generiere_html_abgleich(
+        hide_columns=["Ampel"],
+    ...<7 lines>...
+        output_html=str(default_html) if "output_html" in generiere_html_abgleich.__code__.co_varnames else None
+    )
+TypeError: generiere_html_abgleich() got an unexpected keyword argument 'output_html'
+2025-09-05 11:28:53,688 ERROR GUI startete nicht innerhalb 5s � vermutlich fehlende Datei/Import
+2025-09-05 11:28:54,827 ERROR Unbehandelter Fehler
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1043, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 994, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 60, in _watchdog
+    show_fatal(f"Startproblem. Siehe Log:\n{LOGFILE}")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 37, in show_fatal
+    raise SystemExit(1)
+SystemExit: 1
+2025-09-05 12:16:05,816 INFO Ticket-Abgleich startet �
+2025-09-05 12:16:05,817 INFO Ticket-Abgleich startet�
+2025-09-05 12:16:05,818 DEBUG Template: C:\Projekte\TicketStatusAbgleich\templates\abgleich_template.html exists=True
+2025-09-05 12:16:07,154 ERROR Fehler beim Erzeugen des HTML
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 121, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        output_html=str(html_path)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: generiere_html_abgleich() got an unexpected keyword argument 'output_html'
+2025-09-05 12:16:10,818 ERROR GUI startete nicht innerhalb 5s � vermutlich fehlende Datei/Import
+2025-09-05 12:16:11,950 ERROR Unbehandelter Fehler
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1043, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 994, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 60, in _watchdog
+    show_fatal(f"Startproblem. Siehe Log:\n{LOGFILE}")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 37, in show_fatal
+    raise SystemExit(1)
+SystemExit: 1
+2025-09-05 12:26:10,262 INFO Ticket-Abgleich startet �
+2025-09-05 12:26:10,264 INFO Ticket-Abgleich startet�
+2025-09-05 12:26:10,264 DEBUG Template: C:\Projekte\TicketStatusAbgleich\templates\abgleich_template.html exists=True
+2025-09-05 12:26:15,269 ERROR GUI startete nicht innerhalb 5s � vermutlich fehlende Datei/Import
+2025-09-05 12:26:22,683 ERROR Unbehandelter Fehler
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1043, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 994, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 60, in _watchdog
+    show_fatal(f"Startproblem. Siehe Log:\n{LOGFILE}")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 37, in show_fatal
+    raise SystemExit(1)
+SystemExit: 1
+2025-10-16 13:17:23,464 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ID'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 129, in generiere_html_abgleich
+    df_ca['ID'] = df_ca['ID'].astype(str).map(extract_id)
+                  ~~~~~^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ID'
+2025-10-16 13:17:45,998 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ID'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 129, in generiere_html_abgleich
+    df_ca['ID'] = df_ca['ID'].astype(str).map(extract_id)
+                  ~~~~~^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ID'
+2025-10-16 13:18:19,506 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 161, in generiere_html_abgleich
+    df_ca['group'] = df_ca['group'].replace(gruppen_mapping)
+                     ~~~~~^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group'
+2025-10-16 13:27:06,529 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 102, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt_am_ca', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Erstellt_am_ca'] not in index"
+2025-10-16 13:27:55,393 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 102, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt_am_ca', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Erstellt_am_ca'] not in index"
+2025-10-16 13:28:14,070 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 97, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 69, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 102, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt_am_ca', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Erstellt_am_ca'] not in index"
+2025-10-17 22:30:04,250 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 145, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team'] not in index"
+2025-10-17 22:32:53,861 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 145, in main
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ]
+        ^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team'] not in index"
+2025-10-20 06:37:58,016 WARNING Failed to delete user data folder: [WinError 32] Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird: 'C:\\Users\\pagwryk\\AppData\\Local\\Temp\\tmp4labt893\\EBWebView\\Default\\EdgeEDrop\\EdgeEDropSQLite.db'
+2025-10-20 07:33:49,054 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 103, in generiere_html_abgleich
+    df_ca = pd.read_excel(ca_path, dtype={'Incident #': str})
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+        io,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 1550, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 1402, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'c:\\Projekte\\TicketStatusAbgleich\\Data\\ca-export.xlsx'
+2025-10-20 07:35:28,733 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 103, in generiere_html_abgleich
+    df_ca = pd.read_excel(ca_path, dtype={'Incident #': str})
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+        io,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 1550, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 1402, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'c:\\Projekte\\TicketStatusAbgleich\\Data\\ca-export.xlsx'
+2025-10-20 14:26:20,964 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team'] not in index"
+2025-10-20 14:26:48,866 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team'] not in index"
+2025-10-20 14:27:34,232 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 85, in sync_and_render
+    moved = pairwise_move_if_ready(cfg, log=print_safe)
+  File "c:\Projekte\TicketStatusAbgleich\helpers_sync.py", line 65, in pairwise_move_if_ready
+    os.replace(tmp_sx, sx_dst)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'c:\\Projekte\\TicketStatusAbgleich\\Data\\sx-export.xlsx.part' -> 'c:\\Projekte\\TicketStatusAbgleich\\Data\\sx-export.xlsx'
+2025-10-20 14:33:37,413 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 14:33:44,860 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 14:34:51,514 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 14:35:46,515 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 14:38:45,264 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 14:46:19,949 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "C:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-10-20 15:08:21,281 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in main
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 89, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "C:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 106, in generiere_html_abgleich
+    df_sx = df_sx[['Nummer', 'Status', 'Erstellt am', 'Antragstellende', 'Alternativ Antragstellende', 'Besitzendes Team', 'Besitzende', 'Beschreibung']].rename(columns={
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Antragstellende', 'Alternativ Antragstellende'] not in index"
+2025-12-11 17:22:03,621 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2025-12-11 17:22:22,482 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2025-12-11 17:22:45,284 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2026-01-05 10:46:38,714 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2026-01-05 10:47:44,181 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2026-01-05 10:55:56,904 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 241, in generiere_html_abgleich
+    df_html[col] = df_html[col].apply(tooltip_html)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 4935, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1422, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1502, in apply_standard
+    mapped = obj._map_values(
+        mapper=curried, na_action=action, convert=self.convert_dtype
+    )
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\base.py", line 925, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action, convert=convert)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\algorithms.py", line 1743, in map_array
+    return lib.map_infer(values, mapper, convert=convert)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 2999, in pandas._libs.lib.map_infer
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 235, in tooltip_html
+    plain = html.escape(str(text).replace("\n", " ").replace("\r", " ").strip())
+            ^^^^
+NameError: cannot access free variable 'html' where it is not associated with a value in enclosing scope. Did you forget to import 'html'?
+2026-01-05 15:56:30,291 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group_ca'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 188, in generiere_html_abgleich
+    df_ca['group_ca'] = df_ca['group_ca'].replace(gruppen_mapping)
+                        ~~~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group_ca'
+2026-01-05 15:56:48,109 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group_ca'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 188, in generiere_html_abgleich
+    df_ca['group_ca'] = df_ca['group_ca'].replace(gruppen_mapping)
+                        ~~~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group_ca'
+2026-01-05 15:57:21,615 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group_ca'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 188, in generiere_html_abgleich
+    df_ca['group_ca'] = df_ca['group_ca'].replace(gruppen_mapping)
+                        ~~~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group_ca'
+2026-01-05 15:58:19,502 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group_ca'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 188, in generiere_html_abgleich
+    df_ca['group_ca'] = df_ca['group_ca'].replace(gruppen_mapping)
+                        ~~~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group_ca'
+2026-01-05 16:00:07,815 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'group_ca'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 188, in generiere_html_abgleich
+    df_ca['group_ca'] = df_ca['group_ca'].replace(gruppen_mapping)
+                        ~~~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'group_ca'
+2026-01-05 16:25:11,052 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 319, in generiere_html_abgleich
+    val = row[col]
+          ~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1127, in __getitem__
+    return self._values[key]
+           ~~~~~~~~~~~~^^^^^
+IndexError: index 14 is out of bounds for axis 0 with size 14
+2026-01-05 16:25:42,419 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 319, in generiere_html_abgleich
+    val = row[col]
+          ~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1127, in __getitem__
+    return self._values[key]
+           ~~~~~~~~~~~~^^^^^
+IndexError: index 14 is out of bounds for axis 0 with size 14
+2026-01-06 06:57:17,208 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 156, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 146, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 319, in generiere_html_abgleich
+    val = row[col]
+          ~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1127, in __getitem__
+    return self._values[key]
+           ~~~~~~~~~~~~^^^^^
+IndexError: index 14 is out of bounds for axis 0 with size 14
+2026-01-06 13:21:01,999 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 179, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 155, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 145, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 398, in generiere_html_abgleich
+    mask_overdue = (df_merged["Ampel"] == "GRUEN") & (erstellt_dt.notna()) & (erstellt_dt <= grenze)
+                                                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\arraylike.py", line 52, in __le__
+    return self._cmp_method(other, operator.le)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 6130, in _cmp_method
+    res_values = ops.comparison_op(lvalues, rvalues, op)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\ops\array_ops.py", line 344, in comparison_op
+    res_values = comp_method_OBJECT_ARRAY(op, lvalues, rvalues)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\ops\array_ops.py", line 129, in comp_method_OBJECT_ARRAY
+    result = libops.scalar_compare(x.ravel(), y, op)
+  File "pandas/_libs/ops.pyx", line 107, in pandas._libs.ops.scalar_compare
+TypeError: '<=' not supported between instances of 'str' and 'datetime.datetime'
+2026-01-06 15:17:38,022 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 179, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 155, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 145, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 90, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel"],
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        ],
+        ^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 113, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-01-16 07:26:37,908 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 114, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-01-16 07:26:45,773 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 114, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-01-29 14:01:25,766 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 856, in move
+    os.rename(src, real_dst)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx' -> 'c:\\Projekte\\TicketStatusAbgleich\\Data\\sx-export.xlsx.part'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 88, in sync_and_render
+    moved = pairwise_move_if_ready(cfg, log=print_safe)
+  File "c:\Projekte\TicketStatusAbgleich\helpers_sync.py", line 62, in pairwise_move_if_ready
+    shutil.move(str(sx_dl), str(tmp_sx))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 876, in move
+    copy_function(src, real_dst)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden
+2026-02-05 07:37:54,072 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 856, in move
+    os.rename(src, real_dst)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+FileExistsError: [WinError 183] Eine Datei kann nicht erstellt werden, wenn sie bereits vorhanden ist: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx' -> 'c:\\Projekte\\TicketStatusAbgleich\\Data\\sx-export.xlsx.part'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 88, in sync_and_render
+    moved = pairwise_move_if_ready(cfg, log=print_safe)
+  File "c:\Projekte\TicketStatusAbgleich\helpers_sync.py", line 62, in pairwise_move_if_ready
+    shutil.move(str(sx_dl), str(tmp_sx))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 876, in move
+    copy_function(src, real_dst)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 32] Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird
+2026-02-24 01:30:17,807 WARNING Failed to delete user data folder: [WinError 32] Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird: 'C:\\Users\\pagwryk\\AppData\\Local\\Temp\\tmpo_vjlvvt\\EBWebView\\Default\\Cache\\No_Vary_Search\\journal.baj'
+2026-03-02 09:38:58,853 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 114, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-04 15:43:00,387 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 114, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-04 16:10:32,213 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'sx_owner'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 247, in generiere_html_abgleich
+    df_merged['Ampel'] = df_merged.apply(status_farbe, axis=1)
+                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 10381, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 916, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1063, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1081, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 236, in status_farbe
+    not row['sx_owner'].endswith('PDAG'):
+        ~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1130, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1246, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'sx_owner'
+2026-03-04 16:10:41,570 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'sx_owner'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 247, in generiere_html_abgleich
+    df_merged['Ampel'] = df_merged.apply(status_farbe, axis=1)
+                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 10381, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 916, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1063, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1081, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 236, in status_farbe
+    not row['sx_owner'].endswith('PDAG'):
+        ~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1130, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1246, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'sx_owner'
+2026-03-04 16:11:01,826 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'sx_owner'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 247, in generiere_html_abgleich
+    df_merged['Ampel'] = df_merged.apply(status_farbe, axis=1)
+                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 10381, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 916, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1063, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\apply.py", line 1081, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 236, in status_farbe
+    not row['sx_owner'].endswith('PDAG'):
+        ~~~^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1130, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\series.py", line 1246, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'sx_owner'
+2026-03-17 13:40:49,942 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 154, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 144, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 92, in sync_and_render
+    generiere_html_abgleich(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        hide_columns=["Ampel", "Deep Link"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+            "Erstellt am", "Last_modified", "Antragstellende", "Benutzer", "Beschreibung"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 114, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'

@@ -1,0 +1,34 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Build / EXE
+build/
+dist/
+*.spec
+
+# Logs / temporär
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Export / Output Daten
+output/
+downloads/
+exports/
+*.html
+*.xlsx
+
+# Config mit Zugangsdaten
+config.json

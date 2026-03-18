@@ -1,0 +1,10 @@
+@echo off
+cd /d "%~dp0"
+echo ============================================
+echo Starte den Ticketstatus-Abgleich...
+echo ============================================
+python ExcelAbgleich.py
+echo.
+echo Vorgang abgeschlossen. Ergebnis befindet sich in:
+echo %CD%\Data\status_abgleich.xlsx
+pause

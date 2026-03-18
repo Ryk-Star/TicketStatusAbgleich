@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticketstatus Abgleich</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        h1 {
+            background-color: #333;
+            color: #fff;
+            margin: 0;
+            padding: 0.5em 1em;
+            font-size: 16px;
+        }
+
+        .topbar {
+            background-color: #e0e0e0;
+            padding: 0.5em 1em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        
+        #suchfeld {
+            padding: 4px;
+            font-size: 12px;
+            width: 250px;
+        }
+
+        #datenstand {
+            font-size: 12px;
+            color: #333;
+            text-align: right;
+            line-height: 1.4;
+        }
+
+        #datenstand .label {
+            font-weight: 600;
+            color: #111;
+        }
+
+        #datenstand .meta {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        #datenstand .exports {
+            color: #555;
+        }
+
+        #datenstand .exports span {
+            white-space: nowrap;
+            margin-left: 6px;
+        }
+
+        #datenstand .icon {
+            margin-right: 3px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 4px;
+            text-align: left;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        th {
+            background: #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            cursor: col-resize;
+        }
+
+        tr:hover {
+            background-color: #f2f2f2;
+        }
+
+        #context-menu {
+            position: absolute;
+            display: none;
+            background: white;
+            border: 1px solid #999;
+            z-index: 10;
+            font-size: 12px;
+        }
+
+        #context-menu div {
+            padding: 4px 10px;
+            cursor: pointer;
+        }
+
+        #context-menu div:hover {
+            background: #ddd;
+        }
+
+        #abgleich-tabelle td:first-child {
+            font-family: "Consolas", "Courier New", monospace;
+            text-align: right;
+            font-weight: 600;
+        }
+
+        #abgleich-tabelle a.idlink {
+            color: #004c99;
+            text-decoration: none;
+        }
+
+        #abgleich-tabelle a.idlink:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Ticketstatus Abgleich</h1>
+<div class="topbar">
+        <input type="text" id="suchfeld" placeholder="Tabelle durchsuchen...">
+        <div id="datenstand">Stand: <!--DATENSTAND--></div>
+    </div>
+
+<div id="legende" style="padding: 0.5em 1em; font-size: 11px; color: #333;">
+    <!--LEGENDE-->
+</div>
+
+    <table id="abgleich-tabelle">
+        <thead>
+            <tr><!--TH--></tr>
+        </thead>
+        <tbody>
+            <!--TABELLE-->
+        </tbody>
+    </table>
+
+    <div id="context-menu">
+        <div data-sort="asc">↑ Aufsteigend sortieren</div>
+        <div data-sort="desc">↓ Absteigend sortieren</div>
+    </div>
+
+    <script>
+        // 🔍 Filterfunktion
+        document.getElementById("suchfeld").addEventListener("input", function () {
+            const suchbegriff = this.value.toLowerCase();
+            const zeilen = document.querySelectorAll("#abgleich-tabelle tbody tr");
+            zeilen.forEach(zeile => {
+                zeile.style.display = [...zeile.cells].some(td => td.textContent.toLowerCase().includes(suchbegriff)) ? "" : "none";
+            });
+        });
+
+        // 📋 Kontextmenü für Sortierung
+        const contextMenu = document.getElementById("context-menu");
+        let aktuellerSpaltenIndex = null;
+
+        // 📋 Klick auf Zelle = Inhalt kopieren
+        document.querySelectorAll("#abgleich-tabelle td").forEach(td => {
+            td.addEventListener("click", () => {
+                const text = td.textContent.trim();
+                if (text) {
+                    navigator.clipboard.writeText(text).then(() => {
+                        td.style.backgroundColor = "#cdeffd";
+                        setTimeout(() => td.style.backgroundColor = "", 400);
+                    });
+                }
+            });
+        });
+
+        document.querySelectorAll("#abgleich-tabelle th").forEach((th, index) => {
+            th.addEventListener("contextmenu", (e) => {
+                e.preventDefault();
+                aktuellerSpaltenIndex = index;
+                contextMenu.style.top = `${e.pageY}px`;
+                contextMenu.style.left = `${e.pageX}px`;
+                contextMenu.style.display = "block";
+            });
+
+            // Spaltenbreiten-Anpassung
+            th.addEventListener("mousedown", function (e) {
+                if (e.offsetX > th.offsetWidth - 8) {
+                    const startX = e.pageX;
+                    const startWidth = th.offsetWidth;
+                    function moveHandler(e) {
+                        const delta = e.pageX - startX;
+                        th.style.width = startWidth + delta + "px";
+                    }
+                    function upHandler() {
+                        document.removeEventListener("mousemove", moveHandler);
+                        document.removeEventListener("mouseup", upHandler);
+                    }
+                    document.addEventListener("mousemove", moveHandler);
+                    document.addEventListener("mouseup", upHandler);
+                }
+            });
+        });
+
+        document.addEventListener("click", () => {
+            contextMenu.style.display = "none";
+        });
+
+        contextMenu.addEventListener("click", (e) => {
+            if (!e.target.dataset.sort) return;
+            const richtung = e.target.dataset.sort === "asc";
+            const tbody = document.querySelector("#abgleich-tabelle tbody");
+            const zeilen = Array.from(tbody.querySelectorAll("tr"));
+            zeilen.sort((a, b) => {
+                const zelleA = a.cells[aktuellerSpaltenIndex].textContent.trim();
+                const zelleB = b.cells[aktuellerSpaltenIndex].textContent.trim();
+                return richtung ? zelleA.localeCompare(zelleB) : zelleB.localeCompare(zelleA);
+            });
+            zeilen.forEach(tr => tbody.appendChild(tr));
+            contextMenu.style.display = "none";
+        });
+    </script>
+</body>
+</html>
