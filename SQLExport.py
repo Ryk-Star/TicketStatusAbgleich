@@ -13,6 +13,35 @@ from sqlalchemy import create_engine, text
 
 SQL_QUERY = """
 SELECT
+    'BST' AS [Typ],
+    number AS [Nummer],
+    createddatetime AS [Erstellt am],
+    lastmodifieddatetime AS [Geändert am],
+    CASE
+        WHEN [state] IN ('Waiting_Approval') THEN N'Auf Genehmigung warten'
+        WHEN [state] IN ('Rejected') THEN N'Abgelehnt'
+        WHEN [state] IN ('Postponed') THEN N'Zurückgestellt'
+        WHEN [state] IN ('In_Progress') THEN N'In Bearbeitung'
+        WHEN [state] IN ('Completed') THEN N'Erledigt'
+        WHEN [state] IN ('Closed') THEN N'Geschlossen'
+        WHEN [state] IN ('Cancelled') THEN N'Abgebrochen'
+        ELSE [state]
+    END AS [Status],
+    requestownerteam AS [Besitzendes Team],
+    requestername AS [Antragstellende],
+    alternativerequestername AS [Alternativ Antragstellende],
+    [descriptionplain] AS [Beschreibung],
+    lastmodifiedby AS [Geändert von],
+    requestowner AS [Besitzende],
+    [check] AS [zu prüfen],
+    linkurl AS [Deep Link]
+FROM requestfulfilment$requestshadow WITH (NOLOCK)
+WHERE [state] NOT IN ('Cancelled', 'Closed', 'Completed', 'Rejected')
+
+UNION ALL
+
+SELECT
+    'TCK' AS [Typ],
     number AS [Nummer],
     createddatetime AS [Erstellt am],
     lastmodifieddatetime AS [Geändert am],
@@ -36,7 +65,8 @@ SELECT
     linkurl AS [Deep Link]
 FROM incidentmanagement$incidentshadow WITH (NOLOCK)
 WHERE [state] NOT IN ('Cancelled', 'Draft', 'Closed', 'Resolved')
-ORDER BY createddatetime DESC;
+
+ORDER BY [Erstellt am] DESC;
 """.strip()
 
 

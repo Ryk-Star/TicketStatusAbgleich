@@ -1736,3 +1736,1107 @@ Traceback (most recent call last):
     return os.stat(self, follow_symlinks=follow_symlinks)
            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-18 16:53:42,821 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 219, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 209, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 169, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 599, in generiere_html_abgleich_requests
+    df_merged, ca_ticket_links_dict = normalisiere_und_merge_requests(
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        roh["df_ca"], roh["df_sx"], roh["ca_path"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 240, in normalisiere_und_merge_requests
+    df_ca_req = df_ca[[
+                ~~~~~^^
+        "type", "External System Ticket", "Incident #", "Status", "Last Mod.", "Group", "Assignee"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ]].rename(columns={
+    ^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['type'] not in index"
+2026-03-18 16:57:52,170 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 219, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 209, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 169, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 599, in generiere_html_abgleich_requests
+    df_merged, ca_ticket_links_dict = normalisiere_und_merge_requests(
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        roh["df_ca"], roh["df_sx"], roh["ca_path"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 240, in normalisiere_und_merge_requests
+    df_ca_req = df_ca[[
+                ~~~~~^^
+        "type", "External System Ticket", "Incident #", "Status", "Last Mod.", "Group", "Assignee"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ]].rename(columns={
+    ^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['type'] not in index"
+2026-03-18 17:03:44,837 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 220, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 210, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 170, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 125, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 599, in generiere_html_abgleich_requests
+    df_merged, ca_ticket_links_dict = normalisiere_und_merge_requests(
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        roh["df_ca"], roh["df_sx"], roh["ca_path"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 240, in normalisiere_und_merge_requests
+    df_ca_req = df_ca[[
+                ~~~~~^^
+        "type", "External System Ticket", "Incident #", "Status", "Last Mod.", "Group", "Assignee"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ]].rename(columns={
+    ^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['type'] not in index"
+2026-03-19 07:46:24,344 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 220, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 210, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 170, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 563, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-19 08:30:13,170 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 220, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 210, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 170, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 563, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-19 08:45:50,148 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 220, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 210, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 170, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 572, in generiere_html_abgleich
+    df_merged, ca_ticket_links_dict = normalisiere_und_merge_incidents(
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        roh["df_ca"], roh["df_sx"], roh["ca_path"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 172, in normalisiere_und_merge_incidents
+    df_ca = df_ca[[
+            ~~~~~^^
+        "External System Ticket", "Incident #", "Status", "Last Mod.", "Group", "Assignee"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ]].rename(columns={
+    ^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Incident #'] not in index"
+2026-03-19 10:10:56,016 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 219, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 209, in job_sync_and_render
+    sync_and_render(cfg)   # macht: SQL-Freshness -> pairwise_move_if_ready -> render
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 170, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 124, in aktualisiere_abgleiche
+    generiere_html_abgleich(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 565, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-19 16:02:45,712 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 248, in <module>
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 243, in main
+    sched.add_job(job_sync_and_render, every_seconds=interval, name="Sync+Render")
+    ^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-19 16:04:39,021 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    try:
+    
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    # ---- GUI starten (Mainloop) ----
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-19 16:06:50,687 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 260, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-19 16:24:43,155 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 260, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-19 16:25:51,082 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 260, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-19 16:53:25,394 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-20 16:49:58,129 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 09:36:49,548 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 13:29:07,445 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 13:35:43,545 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 13:37:24,903 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 13:44:43,018 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 14:02:31,168 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 14:03:48,429 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 14:07:00,635 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 14:20:27,740 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 14:30:12,712 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Ampel'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 166, in aktualisiere_abgleiche
+    generiere_html_abgleich_requests(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 697, in generiere_html_abgleich_requests
+    render_html_datei(
+    ~~~~~~~~~~~~~~~~~^
+        df_merged=df_merged,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        output_filename="status_abgleich_requests.html",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 542, in render_html_datei
+    for a in df_merged["Ampel"].astype(str).tolist()
+             ~~~~~~~~~^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Ampel'
+2026-03-24 15:07:19,906 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-24 16:28:37,513 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 07:30:23,289 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 14:08:23,863 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 15:08:06,416 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 16:12:28,348 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 16:18:26,528 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 16:18:37,494 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 249, in main
+    job_sync_and_render()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 241, in job_sync_and_render
+    sync_and_render(cfg)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 207, in sync_and_render
+    aktualisiere_abgleiche()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 165, in aktualisiere_abgleiche
+    generiere_html_abgleich(**COMMON_RENDER_KWARGS)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Projekte\TicketStatusAbgleich\ExcelAbgleich.py", line 703, in generiere_html_abgleich
+    verschiebe_exports()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in verschiebe_exports
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+  File "c:\Projekte\TicketStatusAbgleich\ExportFileMove.py", line 39, in <lambda>
+    neueste = max(passende_dateien, key=lambda f: f.stat().st_mtime)
+                                                  ~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 515, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Das System kann die angegebene Datei nicht finden: 'C:\\Users\\pagwryk\\Downloads\\ExportedData.xlsx'
+2026-03-25 16:20:05,970 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 16:29:16,481 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-25 16:33:00,604 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 07:10:34,248 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 07:19:52,151 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 07:29:03,880 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 08:23:41,970 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 08:26:17,637 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 08:33:49,443 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 08:41:53,666 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 08:49:36,389 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-26 15:12:17,461 WARNING Failed to delete user data folder: [WinError 32] Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird: 'C:\\Users\\pagwryk\\AppData\\Local\\Temp\\tmpexe4x81r\\EBWebView\\Default\\Cache\\No_Vary_Search\\journal.baj'
+2026-03-26 16:56:18,071 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 10:06:13,933 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 11:11:51,471 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 11:16:59,899 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 11:22:31,687 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 11:28:12,417 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 11:34:00,959 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 14:26:10,327 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 14:47:58,716 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 14:55:03,281 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 15:04:37,309 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 15:18:49,623 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-27 16:02:54,865 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-30 09:47:19,511 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-03-30 09:49:27,698 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-01 08:56:42,065 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-01 10:22:07,660 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-01 11:12:09,861 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 264, in <module>
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 259, in main
+    sched = Scheduler(log=print_safe)
+    ^^^^^^^^^^^^^^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-01 13:14:30,264 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 286, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 281, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-14 11:16:43,230 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 286, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 281, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.
+2026-04-15 07:43:09,234 ERROR Unerwarteter Fehler beim Start
+Traceback (most recent call last):
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 286, in <module>
+    main()
+    ~~~~^^
+  File "c:\Projekte\TicketStatusAbgleich\AbgleichVorschau.py", line 281, in main
+    webview.start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Projekte\TicketStatusAbgleich\.venv\Lib\site-packages\webview\__init__.py", line 220, in start
+    raise WebViewException('You must create a window first before calling this function.')
+webview.errors.WebViewException: You must create a window first before calling this function.

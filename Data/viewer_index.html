@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Ticketstatus Abgleich</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6f8;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px;
+      background: #1f4e79;
+      color: white;
+      font-size: 14px;
+    }
+    .topbar label {
+      font-weight: bold;
+    }
+    .topbar select {
+      padding: 4px 8px;
+      font-size: 14px;
+    }
+    iframe {
+      width: 100%;
+      height: calc(100vh - 52px);
+      border: none;
+      background: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <label for="ansicht">Ansicht:</label>
+    <select id="ansicht" onchange="wechselAnsicht()">
+      <option value="status_abgleich.html">Störungen</option>
+      <option value="status_abgleich_requests.html">Bestellungen</option>
+    </select>
+  </div>
+
+  <iframe id="contentFrame"></iframe>
+
+  <script>
+    function aktuelleAnsicht() {
+      return localStorage.getItem("ticketstatus_ansicht") || "status_abgleich.html";
+    }
+
+    function ladeAnsicht(datei) {
+      const ts = new Date().getTime();
+      document.getElementById("contentFrame").src = datei + "?v=" + ts;
+    }
+
+    function wechselAnsicht() {
+      const auswahl = document.getElementById("ansicht").value;
+      localStorage.setItem("ticketstatus_ansicht", auswahl);
+      ladeAnsicht(auswahl);
+    }
+
+    window.onload = function() {
+      const ansicht = aktuelleAnsicht();
+      document.getElementById("ansicht").value = ansicht;
+      ladeAnsicht(ansicht);
+    };
+  </script>
+</body>
+</html>
